@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Docs only: the nginx sample in the Error Pages doc now sets `X-Forwarded-For` to
+  `$remote_addr` instead of `$proxy_add_x_forwarded_for`, matching the `ophix-server-base`
+  2026.11.20.01 nginx template. Appending the client-supplied header let callers spoof
+  their source IP. If you copied this sample into a server's nginx config, update it.
+  Version bumped to match `ophix-server-base`.
 - Corrected a comment in `select2-init.js` describing how the filter-sidebar
   dropdown's selection handler interacts with `ophix-server-base`'s filter-
   memory mechanism — no functional change here; the real fix landed in
