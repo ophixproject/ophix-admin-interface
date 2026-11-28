@@ -1,6 +1,6 @@
 # Ophix Admin Interface Release Notes
 
-## Unreleased
+## 2026.11.20.01
 
 - Docs only: the nginx sample in the Error Pages doc now sets `X-Forwarded-For` to
   `$remote_addr` instead of `$proxy_add_x_forwarded_for`, matching the `ophix-server-base`
